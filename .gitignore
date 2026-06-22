@@ -1,0 +1,8 @@
+# macOS
+.DS_Store
+
+# Editor / tooling
+.vscode/
+.idea/
+*.log
+node_modules/
